@@ -4,6 +4,7 @@ import Dashboard from './pages/Dashboard';
 import CaseDetails from './pages/CaseDetails';
 import Research from './pages/Research';
 import Drafting from './pages/Drafting';
+import HearingDocument from './pages/HearingDocument';
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
             <Route path="/case/:id" element={<CaseDetails />} />
             <Route path="/research" element={<Research />} />
             <Route path="/drafting" element={<Drafting />} />
+            <Route path="/hearing-document" element={<HearingDocument />} />
           </Routes>
         </main>
       </div>

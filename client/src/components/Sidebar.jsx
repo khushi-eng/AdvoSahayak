@@ -7,6 +7,7 @@ const Sidebar = () => {
     { path: '/', label: 'Dashboard', icon: '📊' },
     { path: '/research', label: 'Research', icon: '🔍' },
     { path: '/drafting', label: 'Drafting', icon: '📝' },
+    { path: '/hearing-document', label: 'Hearing Docs', icon: '⚖️' },
   ];
 
   return (

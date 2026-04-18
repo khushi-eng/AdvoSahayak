@@ -25,10 +25,12 @@ mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/advo-saha
 const caseRoutes = require('./routes/caseRoutes');
 const researchRoutes = require('./routes/researchRoutes');
 const draftingRoutes = require('./routes/draftingRoutes');
+const hearingDocumentRoutes = require('./routes/hearingDocumentRoutes');
 
 app.use('/api/cases', caseRoutes);
 app.use('/api/research', researchRoutes);
 app.use('/api/drafting', draftingRoutes);
+app.use('/api/hearing-document', hearingDocumentRoutes);
 
 // Basic route
 app.get('/', (req, res) => {
